@@ -1,6 +1,7 @@
 # Symptoms
 
-The ssh non-interactive commands not working anymore. For example:
+The ssh non-interactive commands not working anymore. 
+For example:
 `ssh ubuntu@IP 'ls -al'`
 returned empty string all the time. 
 One effect of this was that all ansible playbooks executions failed.   
