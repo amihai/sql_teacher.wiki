@@ -98,6 +98,20 @@ Dec 17 11:50:16 agent-one-1 sshd[2338]: pam_unix(sshd:auth): authentication fail
 Dec 17 11:50:18 agent-one-1 sshd[2338]: Failed password for invalid user Root from 220.246.43.172 port 51203 ssh2
 ```
 
+`sudo journalctl -f _COMM=sshd`
+```
+Dec 17 11:50:49 agent-one-1 sshd[2344]: Accepted password for ansible from 79.119.88.42 port 62629 ssh2
+Dec 17 11:50:49 agent-one-1 sshd[2344]: pam_unix(sshd:session): session opened for user ansible(uid=1001) by ansible(uid=0)
+Dec 17 11:57:03 agent-one-1 sshd[2736]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.134.26.236  user=root
+Dec 17 11:57:04 agent-one-1 sshd[2736]: Failed password for root from 45.134.26.236 port 40461 ssh2
+Dec 17 11:57:05 agent-one-1 sshd[2736]: Connection closed by authenticating user root 45.134.26.236 port 40461 [preauth]
+Dec 17 11:57:05 agent-one-1 sshd[2739]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.134.26.236  user=root
+Dec 17 11:57:07 agent-one-1 sshd[2739]: Failed password for root from 45.134.26.236 port 38081 ssh2
+Dec 17 11:57:07 agent-one-1 sshd[2739]: Connection closed by authenticating user root 45.134.26.236 port 38081 [preauth]
+Dec 17 11:57:08 agent-one-1 sshd[2744]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.134.26.236  user=root
+Dec 17 11:57:09 agent-one-1 sshd[2744]: Failed password for root from 45.134.26.236 port 32647 ssh2
+```
+
 # Quick Action
 
 1. Stop the machine
