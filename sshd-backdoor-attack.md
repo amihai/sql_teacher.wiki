@@ -74,6 +74,16 @@ Dec 17 11:23:10 agent-one-1 sshd[1777]: Accepted password for ansible from 79.11
 Dec 17 11:23:37 agent-one-1 sshd[1900]: Accepted password for ansible from 79.119.88.42 port 57977 ssh2
 ```
 
+`sudo journalctl _COMM=sshd | grep -E "Failed|authentication failure" | wc -l`
+```
+15515
+```
+
+`sudo journalctl _COMM=sshd | grep -E "Failed|authentication failure" | grep from| awk -F'from' '{print $2}' | awk '{print $1}' | sort | uniq | wc -l`
+```
+212
+```
+
 # Quick Action
 
 1. Stop the machine
