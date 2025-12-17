@@ -57,6 +57,23 @@ Dec 13 10:25:40 agent-one-1 sshd[3928354]: Failed password for root from 209.38.
 ```
 The IPs listed here are from all over the world (Vietnam, Netherland, etc).
 
+`sudo journalctl _COMM=sshd | grep "Accepted" | grep ansible | grep "Accepted password for ansible`
+
+```
+Dec 09 06:49:44 agent-one-1 sshd[53527]: Accepted password for ansible from 68.183.10.5 port 56818 ssh2
+Dec 09 14:54:54 agent-one-1 sshd[428495]: Accepted password for ansible from 152.42.132.45 port 39344 ssh2
+Dec 10 12:25:18 agent-one-1 sshd[1546786]: Accepted password for ansible from 142.93.229.24 port 59058 ssh2
+Dec 10 22:18:04 agent-one-1 sshd[3900]: Accepted password for ansible from 152.42.140.179 port 38738 ssh2
+Dec 10 22:19:57 agent-one-1 sshd[4033]: Accepted password for ansible from 152.42.140.179 port 33922 ssh2
+Dec 11 11:11:40 agent-one-1 sshd[14221]: Accepted password for ansible from 152.42.134.118 port 36990 ssh2
+Dec 11 11:15:43 agent-one-1 sshd[14387]: Accepted password for ansible from 152.42.134.118 port 58076 ssh2
+Dec 11 20:34:36 agent-one-1 sshd[526364]: Accepted password for ansible from 209.38.103.93 port 46276 ssh2
+Dec 12 17:36:08 agent-one-1 sshd[2577119]: Accepted password for ansible from 64.225.66.224 port 35936 ssh2
+Dec 17 11:19:42 agent-one-1 sshd[2168]: Accepted password for ansible from 79.119.88.42 port 58214 ssh2
+Dec 17 11:23:10 agent-one-1 sshd[1777]: Accepted password for ansible from 79.119.88.42 port 57976 ssh2
+Dec 17 11:23:37 agent-one-1 sshd[1900]: Accepted password for ansible from 79.119.88.42 port 57977 ssh2
+```
+
 # Quick Action
 
 1. Stop the machine
