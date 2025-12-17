@@ -16,6 +16,7 @@ crontab() { --- 2>&1 | sed 's/---/crontab/' 2>/dev/null; }
 ```
 Removing this lines or the entire `.bashrc` recreated the file immediately.
 
+After changing the root password and commenting the .bashrc content I found:
 `sudo crontab -l`
 
 ```
